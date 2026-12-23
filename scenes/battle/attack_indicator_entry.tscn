@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://cev2apet6rpth"]
+
+[ext_resource type="Texture2D" uid="uid://8i0k5l752bqw" path="res://sprites/references/attackpress.png" id="1_prcg6"]
+[ext_resource type="Texture2D" uid="uid://b74r2es2wvqrh" path="res://sprites/actors/kris/battle/head_0.png" id="2_4pmyv"]
+[ext_resource type="Texture2D" uid="uid://dfbm0um00vp7h" path="res://sprites/battle/attackpress.png" id="3_4pmyv"]
+[ext_resource type="Script" uid="uid://d4i7atrgufhi6" path="res://scripts/battle/attack_bolt.gd" id="4_d2cdm"]
+
+[node name="AttackIndicatorEntry" type="Control" unique_id=284718511]
+custom_minimum_size = Vector2(0, 38)
+layout_mode = 3
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 135.0
+offset_top = 83.0
+offset_right = 135.0
+offset_bottom = 121.0
+grow_horizontal = 2
+
+[node name="Attackpress" type="Sprite2D" parent="." unique_id=2078228796]
+visible = false
+position = Vector2(0, -365)
+texture = ExtResource("1_prcg6")
+centered = false
+
+[node name="Head" type="Sprite2D" parent="." unique_id=258954844]
+position = Vector2(6, 7)
+texture = ExtResource("2_4pmyv")
+centered = false
+
+[node name="Attackpress2" type="Sprite2D" parent="." unique_id=2053149189]
+position = Vector2(2, 0)
+texture = ExtResource("3_4pmyv")
+centered = false
+
+[node name="Background" type="ColorRect" parent="." unique_id=1358679019]
+layout_mode = 0
+offset_left = 79.0
+offset_right = 204.0
+offset_bottom = 38.0
+color = Color(0, 0, 1, 1)
+
+[node name="ColorRect" type="ColorRect" parent="Background" unique_id=216575956]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = -2.0
+offset_bottom = -2.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Target" type="ColorRect" parent="." unique_id=713059405]
+layout_mode = 0
+offset_left = 82.0
+offset_right = 93.0
+offset_bottom = 39.0
+color = Color(0.015686275, 0.6313726, 0.9098039, 1)
+
+[node name="ColorRect" type="ColorRect" parent="Target" unique_id=139307534]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = -2.0
+offset_bottom = -2.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Bolt" type="ColorRect" parent="." unique_id=483320013]
+z_index = 1
+layout_mode = 0
+offset_left = 314.0
+offset_right = 320.0
+offset_bottom = 38.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
+script = ExtResource("4_d2cdm")

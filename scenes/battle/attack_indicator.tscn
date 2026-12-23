@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://7xk1e5bhlssc"]
+
+[ext_resource type="Texture2D" uid="uid://8i0k5l752bqw" path="res://sprites/references/attackpress.png" id="1_4ggud"]
+[ext_resource type="PackedScene" uid="uid://cev2apet6rpth" path="res://scenes/battle/attack_indicator_entry.tscn" id="2_ks65g"]
+
+[node name="AttackIndicator" type="Control" unique_id=1811553895]
+layout_mode = 3
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 115.0
+grow_horizontal = 2
+
+[node name="Attackpress" type="Sprite2D" parent="." unique_id=505668923]
+position = Vector2(0, -365)
+texture = ExtResource("1_4ggud")
+centered = false
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1717892735]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="AttackIndicatorEntry" parent="VBoxContainer" unique_id=284718511 instance=ExtResource("2_ks65g")]
+layout_mode = 2
+
+[node name="AttackIndicatorEntry2" parent="VBoxContainer" unique_id=2141291780 instance=ExtResource("2_ks65g")]
+layout_mode = 2
+
+[node name="AttackIndicatorEntry3" parent="VBoxContainer" unique_id=1425704251 instance=ExtResource("2_ks65g")]
+layout_mode = 2

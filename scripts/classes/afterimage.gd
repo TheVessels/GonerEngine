@@ -2,6 +2,7 @@ class_name Afterimage extends Sprite2D
 
 const default_fade_rate := 0.04*30.0
 
+var scale_rate: float = 0.0
 var opacity_rate: float
 var velocity: Vector2
 
@@ -20,6 +21,8 @@ func _init(fade_rate: float = default_fade_rate, starting_opacity: float = 1.0, 
 	velocity = vel
 
 func _process(delta: float) -> void:
+	if scale_rate != 0.0:
+		get_child(0).scale += Vector2.ONE * scale_rate * delta
 	position += velocity * delta
 	modulate.a -= opacity_rate * delta
 	#modulate -= Color(1.25, 1.25, 1.25, 0.0) * delta
